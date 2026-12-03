@@ -1,2 +1,4 @@
-# ArtLensARAsma
-Interactive camera-based drawing and tracing application.
+# Art Lens AR — GitHub Pages
+ارفعي محتويات هذا المجلد (وليس ZIP نفسه) إلى جذر مستودع GitHub. Settings > Pages > Deploy from a branch > main > / (root) > Save. افتحي رابط HTTPS المنشور في Safari، واسمحي بالكاميرا. من المشاركة اختاري إضافة إلى الشاشة الرئيسية.
+
+الملفات لا تحتاج إلى خادم أو npm. الصور والمشروع محلية في المتصفح. يحفظ مشروعاً واحداً فقط. قد يحذف Safari التخزين المحلي. لا توجد ARKit أو تتبع للكانفس. التسجيل يعتمد على MediaRecorder وcanvas.captureStream؛ الالتقاط المتقطع تجريبي وليس تسريع فيديو مضموناً. الفيديو يسجل المشهد المركب. لا توجد حسابات أو مجتمع أو اشتراكات. فحص JavaScript نحوي فقط؛ لم يختبر على iPad حقيقي. عند تغيير الملفات حدّث اسم CACHE في sw.js لتحديث النسخة المخزنة.
