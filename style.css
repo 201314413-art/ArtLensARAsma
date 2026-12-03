@@ -8,3 +8,5 @@ textarea{display:block;width:100%;resize:vertical;background:#15191e;color:#eee;
 #detailMode,#fitView{width:100%;margin:4px 0}#focusRange{width:100%}#cameraInfo{color:#e8c18a}
 
 .rolecards{display:grid;gap:12px}.rolecard{padding:12px;border:2px solid #526b85;border-radius:12px;background:#18232f}.rolecard#ipadCard{border-color:#8b7655;background:#29241c}.rolecard.selected{outline:3px solid #f5d18a;outline-offset:2px}.rolecard h3{margin:6px 0;font-size:17px}.roleicon{font-size:30px}.rolecard button,#disconnect{width:100%;min-height:48px;margin:5px 0}.rolecard #host,.rolecard #joinPair{background:#28634d;border-color:#6cb69a}.rolecard #guest{background:#79582d}.rolecard #easyPair{padding:8px;border:0}#pairID{font-size:26px;letter-spacing:2px}#rtcStatus{padding:10px;background:#11151a;border-radius:9px;overflow-wrap:anywhere}#approve{background:#28634d}#reject{background:#733d3d}
+
+.anchorbox{border:1px solid #57dfbd;border-radius:12px;padding:12px;margin:12px 0}.anchorbox h3{color:#57dfbd}.anchorbox button{display:block;width:100%;margin:6px 0}input[type=number]{width:100%;padding:8px;border-radius:6px} #rtcStatus,#trackStatus{overflow-wrap:anywhere}
